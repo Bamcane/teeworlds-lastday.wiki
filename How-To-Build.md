@@ -22,3 +22,6 @@ via [Homebrew](https://brew.sh):
 brew install icu4c libmaxminddb
 ./bam server_debug_x86_64
 ```
+
+## on Windows
+Maybe not support

@@ -7,6 +7,8 @@ Server command and config.
 > > {some languages version description}
 > > C: {command & config name}
 
-> Default language for players. 
+> Default language for players.
+
 > 玩家默认语言.
+
 > C: sv_default_language

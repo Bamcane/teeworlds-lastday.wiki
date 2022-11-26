@@ -4,7 +4,7 @@ Install [bam](https://github.com/matricks/bam) 0.5.0 build tool. Compile it from
 git clone https://github.com/RemakePower/teeworlds-lastday
 cd teeworlds-lastday
 ```
-Copy bam executable into teeworlds-infclassCR directory.
+Copy bam executable into teeworlds-lastday directory.
 
 ## Before Build
 Should install dependencies.

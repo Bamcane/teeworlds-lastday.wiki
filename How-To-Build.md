@@ -8,7 +8,7 @@ Copy bam executable into teeworlds-lastday directory.
 
 ## Before Build
 Should install dependencies.
-Can refer to [ddnet](https:/github.com/ddnet/ddnet) and [teeworlds](https:/github.com/teeworlds/teeworlds)
+Can refer to [ddnet](https://github.com/ddnet/ddnet) and [teeworlds](https://github.com/teeworlds/teeworlds)
 
 ## on Ubuntu / Mint / Debian
 ```bash

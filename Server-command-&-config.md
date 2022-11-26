@@ -4,8 +4,8 @@ Server command and config.
 >
 > > {some languages version description}
 > >
-> > C: {command & config name}
+> > C: {command & config name} <options>
 
 > Default language for players.
 >
-> C: sv_default_language
+> C: sv_default_language <language name>

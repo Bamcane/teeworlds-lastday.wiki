@@ -1,6 +1,3 @@
-Server command and config.
-
-服务器指令与配置.
 
 > e.g. 
 >
@@ -8,6 +5,11 @@ Server command and config.
 > > {some languages version description}
 > >
 > > C: {command & config name}
+
+Server command and config.
+
+服务器指令与配置.
+
 
 > Default language for players.
 >

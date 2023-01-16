@@ -1,12 +1,10 @@
 # Building
 You need [libpqxx](https://github.com/jtv/libpqxx)(PostgreSQL in C++)
+
+(The minimum g++ version is g++9)
 ## on Ubuntu / Mint / Debian
 ```bash
-git clone https://github.com/jtv/libpqxx.git
-cd libpqxx
-./configure
-make
-make install
+sudo apt install libpqxx-dev libpq-dev cmake g++ curl 
 
 cd ../
 git clone https://github.com/RemakePower/teeworlds-lastday.git

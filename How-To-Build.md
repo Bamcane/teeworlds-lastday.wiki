@@ -17,7 +17,7 @@ make
 ```
 
 ## on MacOS
-Sorry, we doesn't know.
+Sorry, we don't know.
 
 ## on Windows
 Maybe not support
